@@ -1,0 +1,15 @@
+#!/bin/sh
+# This file is part of Arioso Studio, which is free software under the GNU General Public License, version 3.
+# It comes with no warranty.
+# If you did not get a copy of the licence with this file, see https://www.gnu.org/licenses/.
+
+# The first thing that runs in the AppImage: it tells GTK where its files are, and starts the studio.
+
+here=${APPDIR:-$(dirname "$(readlink -f "$0")")}
+export XDG_DATA_DIRS="$here/usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+# The modules of the system were made for another version of GLib, so they are not read.
+export GIO_MODULE_DIR="$here/usr/lib/no-modules"
+if [ -e "$here/usr/lib/loaders.cache" ]; then
+    export GDK_PIXBUF_MODULE_FILE="$here/usr/lib/loaders.cache"
+fi
+exec "$here/usr/bin/arioso-studio" "$@"

@@ -1,0 +1,2716 @@
+# French translations for arioso-studio package.
+# Copyright (C) 2026 The Arioso project
+# This file is distributed under the same license as the arioso-studio package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: arioso-studio\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 22:32+0100\n"
+"PO-Revision-Date: 2026-12-26 21:41+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/checks.rs
+msgid ""
+"The sound went over the full scale at the master: it is cut off at the "
+"output."
+msgstr "Le son a dépassé le maximum au master : il est écrêté à la sortie."
+
+#: src/checks.rs
+#, rust-format
+msgid "Nothing plays into the bus {name}."
+msgstr "Rien ne joue dans le bus {name}."
+
+#: src/checks.rs
+#, rust-format
+msgid "The event {event} plays no sound."
+msgstr "L’événement {event} ne joue aucun son."
+
+#: src/checks.rs
+#, rust-format
+msgid ""
+"The event {event} says which part of its sounds repeats, but it does not "
+"loop."
+msgstr ""
+"L’événement {event} dit quelle partie de ses sons se répète, mais il ne "
+"tourne pas en boucle."
+
+#: src/checks.rs
+#, rust-format
+msgid "The parameter {name} controls nothing."
+msgstr "Le paramètre {name} ne commande rien."
+
+#: src/checks.rs
+#, rust-format
+msgid ""
+"The parameter {name} does not change the {what}: its curve gives the same "
+"value everywhere."
+msgstr ""
+"Le paramètre {name} ne change rien ({what}) : sa courbe donne la même valeur "
+"partout."
+
+#: src/checks.rs
+#, rust-format
+msgid "No event plays the sound {sound}."
+msgstr "Aucun événement ne joue le son {sound}."
+
+#: src/forms.rs
+msgid "name"
+msgstr "nom"
+
+#: src/forms.rs
+msgid "repeats from (s)"
+msgstr "se répète à partir de (s)"
+
+#: src/forms.rs
+msgid "goes back before the end"
+msgstr "revient avant la fin"
+
+#: src/forms.rs
+msgid "goes back at (s)"
+msgstr "revient à (s)"
+
+#: src/forms.rs
+#, rust-format
+msgid "what repeats of {sound}"
+msgstr "ce qui se répète de {sound}"
+
+#: src/forms.rs
+msgid "plays into"
+msgstr "joue dans"
+
+#: src/forms.rs src/ui.rs
+msgid "gain"
+msgstr "gain"
+
+#: src/forms.rs
+msgid "maximum voices heard"
+msgstr "maximum de voix entendues"
+
+#: src/forms.rs
+#, rust-format
+msgid "gain of the send to {sent_to}"
+msgstr "gain de l’envoi vers {sent_to}"
+
+#: src/forms.rs
+msgid "Add a send to"
+msgstr "Ajouter un envoi vers"
+
+#: src/forms.rs
+msgid "Add an effect"
+msgstr "Ajouter un effet"
+
+#: src/forms.rs
+msgid "Remove this bus"
+msgstr "Retirer ce bus"
+
+#: src/forms.rs src/language.rs
+#, rust-format
+msgid "Bus {name}"
+msgstr "Bus {name}"
+
+#: src/forms.rs
+#, rust-format
+msgid "effect {number} of {count}"
+msgstr "effet {number} sur {count}"
+
+#: src/forms.rs
+msgid "Move this effect up"
+msgstr "Monter cet effet"
+
+#: src/forms.rs
+msgid "Move this effect down"
+msgstr "Descendre cet effet"
+
+#: src/forms.rs
+msgid "Remove this effect"
+msgstr "Retirer cet effet"
+
+#: src/forms.rs src/session.rs
+#, rust-format
+msgid "{n} sound"
+msgid_plural "{n} sounds"
+msgstr[0] "{n} son"
+msgstr[1] "{n} sons"
+
+#: src/forms.rs
+#, rust-format
+msgid "plays {sound}"
+msgstr "joue {sound}"
+
+#: src/forms.rs
+msgid "Add a sound"
+msgstr "Ajouter un son"
+
+#: src/forms.rs
+msgid "Remove this event"
+msgstr "Retirer cet événement"
+
+#: src/forms.rs
+#, rust-format
+msgid "Event {name}"
+msgstr "Événement {name}"
+
+#: src/forms.rs
+msgid "value at the start"
+msgstr "valeur au départ"
+
+#: src/forms.rs src/ui.rs
+#, rust-format
+msgid "controls the {what}"
+msgstr "commande : {what}"
+
+#: src/forms.rs
+#, rust-format
+msgid "curve of the {what}"
+msgstr "courbe : {what}"
+
+#: src/forms.rs
+#, rust-format
+msgid "point {number}: input"
+msgstr "point {number} : entrée"
+
+#: src/forms.rs
+#, rust-format
+msgid "point {number}: output"
+msgstr "point {number} : sortie"
+
+#: src/forms.rs
+msgid "Add a point"
+msgstr "Ajouter un point"
+
+#: src/forms.rs
+msgid "Put the points in order"
+msgstr "Mettre les points dans l’ordre"
+
+#: src/forms.rs
+msgid "Add something to control"
+msgstr "Ajouter quelque chose à commander"
+
+#: src/forms.rs
+msgid "Remove this parameter"
+msgstr "Retirer ce paramètre"
+
+#: src/forms.rs
+#, rust-format
+msgid "Parameter {name}"
+msgstr "Paramètre {name}"
+
+#: src/forms.rs
+#, rust-format
+msgid "file: {file}"
+msgstr "fichier : {file}"
+
+#: src/forms.rs
+#, rust-format
+msgid "shape of {name}"
+msgstr "forme de {name}"
+
+#: src/forms.rs
+msgid "decoded while it plays"
+msgstr "décodé pendant la lecture"
+
+#: src/forms.rs src/session.rs
+msgid "played by no event"
+msgstr "joué par aucun événement"
+
+#: src/forms.rs src/session.rs
+#, rust-format
+msgid "played by {events}"
+msgstr "joué par {events}"
+
+#: src/forms.rs
+msgid "Remove this sound"
+msgstr "Retirer ce son"
+
+#: src/forms.rs
+#, rust-format
+msgid "Sound {name}"
+msgstr "Son {name}"
+
+#: src/forms.rs
+msgid "Move this bus up"
+msgstr "Monter ce bus"
+
+#: src/forms.rs
+msgid "Move this bus down"
+msgstr "Descendre ce bus"
+
+#: src/forms.rs
+msgid "Move this event up"
+msgstr "Monter cet événement"
+
+#: src/forms.rs
+msgid "Move this event down"
+msgstr "Descendre cet événement"
+
+#: src/forms.rs
+msgid "Move this parameter up"
+msgstr "Monter ce paramètre"
+
+#: src/forms.rs
+msgid "Move this parameter down"
+msgstr "Descendre ce paramètre"
+
+#: src/forms.rs
+msgid "Move this sound up"
+msgstr "Monter ce son"
+
+#: src/forms.rs
+msgid "Move this sound down"
+msgstr "Descendre ce son"
+
+#: src/forms.rs
+#, rust-format
+msgid "Filter of {bus}"
+msgstr "Filtre de {bus}"
+
+#: src/forms.rs
+msgid "kind"
+msgstr "type"
+
+#: src/forms.rs src/watch.rs
+msgid "frequency (Hz)"
+msgstr "fréquence (Hz)"
+
+#: src/forms.rs src/watch.rs
+msgid "q"
+msgstr "q"
+
+#: src/forms.rs src/watch.rs
+msgid "gain (dB)"
+msgstr "gain (dB)"
+
+#: src/forms.rs
+#, rust-format
+msgid "Delay of {bus}"
+msgstr "Écho de {bus}"
+
+#: src/forms.rs src/watch.rs
+msgid "time (s)"
+msgstr "temps (s)"
+
+#: src/forms.rs src/watch.rs
+msgid "feedback"
+msgstr "réinjection"
+
+#: src/forms.rs src/watch.rs
+msgid "dry"
+msgstr "son direct"
+
+#: src/forms.rs src/watch.rs
+msgid "wet"
+msgstr "son traité"
+
+#: src/forms.rs
+#, rust-format
+msgid "Reverb of {bus}"
+msgstr "Réverbération de {bus}"
+
+#: src/forms.rs src/watch.rs
+msgid "decay (s)"
+msgstr "déclin (s)"
+
+#: src/forms.rs src/watch.rs
+msgid "damping"
+msgstr "amortissement"
+
+#: src/forms.rs
+#, rust-format
+msgid "Compressor of {bus}"
+msgstr "Compresseur de {bus}"
+
+#: src/forms.rs src/watch.rs
+msgid "threshold (dB)"
+msgstr "seuil (dB)"
+
+#: src/forms.rs src/watch.rs
+msgid "ratio"
+msgstr "taux"
+
+#: src/forms.rs src/watch.rs
+msgid "knee (dB)"
+msgstr "douceur du seuil (dB)"
+
+#: src/forms.rs src/watch.rs
+msgid "attack (s)"
+msgstr "attaque (s)"
+
+#: src/forms.rs src/watch.rs
+msgid "release (s)"
+msgstr "relâchement (s)"
+
+#: src/forms.rs src/watch.rs
+msgid "makeup (dB)"
+msgstr "compensation (dB)"
+
+#: src/forms.rs
+#, rust-format
+msgid "Limiter of {bus}"
+msgstr "Limiteur de {bus}"
+
+#: src/forms.rs src/watch.rs
+msgid "ceiling (dB)"
+msgstr "plafond (dB)"
+
+#: src/forms.rs
+msgid "gain variation"
+msgstr "variation du gain"
+
+#: src/forms.rs
+msgid "pitch"
+msgstr "hauteur"
+
+#: src/forms.rs
+msgid "pitch variation (semitones)"
+msgstr "variation de la hauteur (demi-tons)"
+
+#: src/forms.rs src/session.rs
+msgid "looping"
+msgstr "en boucle"
+
+#: src/forms.rs
+msgid "priority"
+msgstr "priorité"
+
+#: src/forms.rs
+msgid "maximum at the same time"
+msgstr "maximum en même temps"
+
+#: src/forms.rs
+msgid "fade-in time (s)"
+msgstr "fondu d’entrée (s)"
+
+#: src/forms.rs
+msgid "fade-out time (s)"
+msgstr "fondu de sortie (s)"
+
+#: src/forms.rs
+msgid "own attenuation by distance"
+msgstr "atténuation propre par la distance"
+
+#: src/forms.rs
+msgid "full volume up to distance"
+msgstr "plein volume jusqu’à la distance"
+
+#: src/forms.rs
+msgid "silent from distance"
+msgstr "silence à partir de la distance"
+
+#: src/forms.rs
+msgid "volume curve"
+msgstr "courbe du volume"
+
+#: src/forms.rs
+msgid "high-frequency limit when far (Hz)"
+msgstr "limite des aigus au loin (Hz)"
+
+#: src/forms.rs
+msgid "size of the source"
+msgstr "taille de la source"
+
+#: src/forms.rs
+msgid "also sends to another bus"
+msgstr "envoie aussi vers un autre bus"
+
+#: src/forms.rs
+msgid "send to bus"
+msgstr "envoi vers le bus"
+
+#: src/forms.rs
+msgid "gain of the send"
+msgstr "gain de l’envoi"
+
+#. Translators: this is the mark between the whole part of a number and its decimals.
+#: src/language.rs
+msgctxt "decimal mark"
+msgid "."
+msgstr ","
+
+#: src/language.rs src/ui.rs
+msgid "Save"
+msgstr "Enregistrer"
+
+#: src/language.rs src/session.rs
+msgctxt "priority"
+msgid "high"
+msgstr "haute"
+
+#: src/language.rs src/session.rs
+msgid "high pass"
+msgstr "passe-haut"
+
+#: src/language.rs src/session.rs
+#, rust-format
+msgid "{size:.1} kB"
+msgstr "{size:.1} ko"
+
+#: src/language.rs src/session.rs
+#, rust-format
+msgid "gain {gain}"
+msgstr "gain {gain}"
+
+#: src/language.rs src/session.rs
+#, rust-format
+msgid "{n} event"
+msgid_plural "{n} events"
+msgstr[0] "{n} événement"
+msgstr[1] "{n} événements"
+
+#. Translators: this is a number of voices.
+#: src/levels.rs
+#, rust-format
+msgid "{n} heard"
+msgid_plural "{n} heard"
+msgstr[0] "{n} entendue"
+msgstr[1] "{n} entendues"
+
+#: src/levels.rs
+#, rust-format
+msgid "{n} voice"
+msgid_plural "{n} voices"
+msgstr[0] "{n} voix"
+msgstr[1] "{n} voix"
+
+#: src/levels.rs
+msgid ""
+"An output device is available again. You can hear the sounds from now on."
+msgstr ""
+"Un périphérique de sortie est de nouveau disponible. Vous entendez les sons "
+"à partir de maintenant."
+
+#: src/levels.rs
+msgid ""
+"The output device is not available any more. The sounds continue to play, "
+"but you cannot hear them until a device is available again."
+msgstr ""
+"Le périphérique de sortie n’est plus disponible. Les sons continuent, mais "
+"vous ne les entendrez pas avant qu’un périphérique soit de nouveau "
+"disponible."
+
+#: src/options.rs
+msgid ""
+"usage: arioso-studio [options] [file]\n"
+"\n"
+"The file is the description of a sound bank (.ron).\n"
+"The studio shows the buses, the events, the parameters and the sounds of the "
+"bank.\n"
+"You can play the events, move the parameters and change the bank.\n"
+"The studio shows what the audio engine does with the bank.\n"
+"When another program changes the file, the studio reads the file again.\n"
+"\n"
+"The file can also be the history of a game (.profiles).\n"
+"The studio writes such a file, and `arioso-profile --record` also writes "
+"one.\n"
+"The studio then shows the game as it was at each moment of the history.\n"
+msgstr ""
+"utilisation : arioso-studio [options] [fichier]\n"
+"\n"
+"Le fichier est la description d’une banque de sons (.ron).\n"
+"Le studio montre les bus, les événements, les paramètres et les sons de la "
+"banque.\n"
+"Vous pouvez jouer les événements, bouger les paramètres et modifier la "
+"banque.\n"
+"Le studio montre ce que le moteur audio fait de la banque.\n"
+"Quand un autre programme modifie le fichier, le studio relit le fichier.\n"
+"\n"
+"Le fichier peut aussi être l’historique d’un jeu (.profiles).\n"
+"Le studio écrit de tels fichiers, et `arioso-profile --record` en écrit "
+"aussi.\n"
+"Le studio montre alors le jeu tel qu’il était à chaque moment de "
+"l’historique.\n"
+
+#: src/options.rs
+msgid "options:"
+msgstr "options :"
+
+#: src/options.rs
+msgid ""
+"  --new                create a new bank with nothing in it, and write\n"
+"                       the bank to the file; the file must not exist yet"
+msgstr ""
+"  --new                créer une nouvelle banque vide, et l’écrire dans\n"
+"                       le fichier ; ce fichier ne doit pas déjà exister"
+
+#: src/options.rs
+msgid "  --volume <0 to 1>    the volume at the start (1 if not given)"
+msgstr "  --volume <0 à 1>     le volume au départ (1 si rien n’est donné)"
+
+#: src/options.rs
+msgid ""
+"  --silent             use no output device: you hear nothing, and the\n"
+"                       studio shows everything in the same way"
+msgstr ""
+"  --silent             ne pas utiliser de périphérique de sortie : vous\n"
+"                       n’entendez rien, et le studio montre tout de la\n"
+"                       même façon"
+
+#: src/options.rs
+msgid "  --light              use a light window, and not the dark window"
+msgstr ""
+"  --light              utiliser une fenêtre claire, au lieu de la sombre"
+
+#: src/options.rs
+msgid ""
+"  --language <code>    the language of the studio: en for English, or fr "
+"for\n"
+"                       French; without this option, it is the language of\n"
+"                       the system"
+msgstr ""
+"  --language <code>    la langue du studio : en pour l’anglais, fr pour\n"
+"                       le français ; sans cette option, c’est la langue\n"
+"                       du système"
+
+#: src/options.rs
+msgid ""
+"  --play <event>       play this event at the start; this option can be\n"
+"                       given many times"
+msgstr ""
+"  --play <événement>   jouer cet événement au départ ; cette option peut\n"
+"                       être donnée plusieurs fois"
+
+#: src/options.rs
+msgid ""
+"  --hear <sound>       play this sound alone at the start, without an\n"
+"                       event; this option can be given many times"
+msgstr ""
+"  --hear <son>         jouer ce son seul au départ, sans événement ;\n"
+"                       cette option peut être donnée plusieurs fois"
+
+#: src/options.rs
+msgid ""
+"  --pause <bus>        make this bus wait at the start, with the sounds\n"
+"                       that play into it (master for the master); this\n"
+"                       option can be given many times"
+msgstr ""
+"  --pause <bus>        mettre ce bus en pause au départ, avec les sons\n"
+"                       qui jouent dedans (master pour le master) ; cette\n"
+"                       option peut être donnée plusieurs fois"
+
+#: src/options.rs
+msgid ""
+"  --mute <bus>         mute this bus at the start (master for the\n"
+"                       master); this option can be given many times"
+msgstr ""
+"  --mute <bus>         couper ce bus au départ (master pour le master) ;\n"
+"                       cette option peut être donnée plusieurs fois"
+
+#: src/options.rs
+msgid ""
+"  --solo <bus>         hear only the sounds of this bus at the start;\n"
+"                       this option can be given many times"
+msgstr ""
+"  --solo <bus>         écouter seulement les sons de ce bus au départ ;\n"
+"                       cette option peut être donnée plusieurs fois"
+
+#: src/options.rs
+msgid ""
+"  --find <words>       show only the events, the parameters and the\n"
+"                       sounds that say these words, at the start"
+msgstr ""
+"  --find <mots>        montrer au départ seulement les événements, les\n"
+"                       paramètres et les sons qui contiennent ces mots"
+
+#: src/options.rs
+msgid ""
+"  --at <right>,<ahead> the place of the source at the start: the\n"
+"                       distance to the right of the middle of the plan,\n"
+"                       then the distance toward the top of the plan"
+msgstr ""
+"  --at <droite>,<avant>\n"
+"                       la place de la source au départ : la distance à\n"
+"                       droite du milieu du plan, puis la distance vers\n"
+"                       le haut du plan"
+
+#: src/options.rs
+msgid ""
+"  --source <right>,<ahead>\n"
+"                       one more source at this place, in addition to the\n"
+"                       first source; this option can be given many times"
+msgstr ""
+"  --source <droite>,<avant>\n"
+"                       une source de plus à cette place, en plus de la\n"
+"                       première ; cette option peut être donnée\n"
+"                       plusieurs fois"
+
+#: src/options.rs
+msgid ""
+"  --listener <right>,<ahead>\n"
+"                       the place of the listener at the start, given in\n"
+"                       the same way; without this option, the listener\n"
+"                       is in the middle of the plan"
+msgstr ""
+"  --listener <droite>,<avant>\n"
+"                       la place de l’auditeur au départ, donnée de la\n"
+"                       même façon ; sans cette option, l’auditeur est au\n"
+"                       milieu du plan"
+
+#: src/options.rs
+msgid ""
+"  --facing <degrees>   the direction that the listener faces at the\n"
+"                       start: 0 is the top of the plan, 90 is the right\n"
+"                       of the plan, and -90 is the left of the plan"
+msgstr ""
+"  --facing <degrés>    la direction dans laquelle l’auditeur regarde au\n"
+"                       départ : 0 est le haut du plan, 90 est la droite\n"
+"                       du plan, et -90 est la gauche du plan"
+
+#: src/options.rs
+msgid ""
+"  --zoom <distance>    show the plan up to this distance from its\n"
+"                       middle only, to see better what is there"
+msgstr ""
+"  --zoom <distance>    montrer le plan seulement jusqu’à cette distance\n"
+"                       de son milieu, pour mieux voir ce qui s’y trouve"
+
+#: src/options.rs
+msgid ""
+"  --passing <speed>    the source moves past the listener by itself, at\n"
+"                       this speed in units of the bank per second (1 to\n"
+"                       1000); a sound from the source has a higher pitch\n"
+"                       when the source comes nearer, and a lower pitch\n"
+"                       when the source goes away"
+msgstr ""
+"  --passing <vitesse>  la source passe toute seule près de l’auditeur, à\n"
+"                       cette vitesse en unités de la banque par seconde\n"
+"                       (1 à 1000) ; un son de la source est plus aigu\n"
+"                       quand la source s’approche, et plus grave quand\n"
+"                       elle s’éloigne"
+
+#: src/options.rs
+msgid ""
+"  --speed-of-sound <speed>\n"
+"                       the speed of sound, in units of the bank per\n"
+"                       second (1 to 1000000); without this option, it\n"
+"                       is 343, as in an engine that was told nothing"
+msgstr ""
+"  --speed-of-sound <vitesse>\n"
+"                       la vitesse du son, en unités de la banque par\n"
+"                       seconde (1 à 1000000) ; sans cette option, elle\n"
+"                       vaut 343, comme dans un moteur à qui on n’a rien\n"
+"                       dit"
+
+#: src/options.rs
+msgid ""
+"  --edit <what>        open this item at the start, ready to be changed:\n"
+"                       bus:world, event:call, parameter:depth,\n"
+"                       sound:step_1, or effect:world:0 for the first\n"
+"                       effect of a bus"
+msgstr ""
+"  --edit <élément>     ouvrir cet élément au départ, prêt à être\n"
+"                       modifié : bus:world, event:call,\n"
+"                       parameter:depth, sound:step_1, ou effect:world:0\n"
+"                       pour le premier effet d’un bus"
+
+#: src/options.rs
+msgid ""
+"  --watch <address>    watch a running game at this address; a game uses\n"
+"                       127.0.0.1:7979 if it was not given another\n"
+"                       address"
+msgstr ""
+"  --watch <adresse>    observer un jeu en marche à cette adresse ;\n"
+"                       un jeu utilise 127.0.0.1:7979 si on ne lui a pas\n"
+"                       donné une autre adresse"
+
+#: src/options.rs
+msgid ""
+"  --record <wav>       record what the studio plays from its start, write\n"
+"                       it to this file after a short time, then quit"
+msgstr ""
+"  --record <wav>       enregistrer ce que joue le studio dès son départ,\n"
+"                       l’écrire dans ce fichier après un temps court,\n"
+"                       puis quitter"
+
+#: src/options.rs
+msgid ""
+"  --screenshot <png>   write a picture of the window to this file after\n"
+"                       a short time, then quit"
+msgstr ""
+"  --screenshot <png>   écrire une image de la fenêtre dans ce fichier\n"
+"                       après un temps court, puis quitter"
+
+#: src/options.rs
+msgid "  --after <seconds>    the length of this short time (1.5 if not given)"
+msgstr ""
+"  --after <secondes>   la longueur de ce temps court (1.5 si rien n’est\n"
+"                       donné)"
+
+#: src/options.rs
+msgid "  --help               show this text"
+msgstr "  --help               montrer ce texte"
+
+#: src/options.rs
+#, rust-format
+msgid "{of} needs a value after it"
+msgstr "{of} doit être suivi d’une valeur"
+
+#: src/options.rs
+#, rust-format
+msgid "{given} is not a language that the studio speaks: give {codes}"
+msgstr "{given} n’est pas une langue que le studio parle : donnez {codes}"
+
+#: src/options.rs
+#, rust-format
+msgid "{given} is not a valid volume: give a number from 0 to 1"
+msgstr "{given} n’est pas un volume valable : donnez un nombre de 0 à 1"
+
+#: src/options.rs
+#, rust-format
+msgid "{given} is not a valid place: give two numbers, for example 3,-1.5"
+msgstr ""
+"{given} n’est pas une place valable : donnez deux nombres, par exemple 3,-1.5"
+
+#: src/options.rs
+#, rust-format
+msgid ""
+"{given} is not a valid direction: give a number of degrees, for example 90"
+msgstr ""
+"{given} n’est pas une direction valable : donnez un nombre de degrés, par "
+"exemple 90"
+
+#: src/options.rs
+#, rust-format
+msgid "{given} is not a valid distance: give a number above 0"
+msgstr ""
+"{given} n’est pas une distance valable : donnez un nombre plus grand que 0"
+
+#: src/options.rs
+#, rust-format
+msgid "{given} is not a valid speed of sound: give a number from 1 to 1000000"
+msgstr ""
+"{given} n’est pas une vitesse du son valable : donnez un nombre de 1 à "
+"1000000"
+
+#: src/options.rs
+#, rust-format
+msgid "{given} is not a valid speed: give a number from 1 to 1000"
+msgstr "{given} n’est pas une vitesse valable : donnez un nombre de 1 à 1000"
+
+#: src/options.rs
+#, rust-format
+msgid ""
+"{given} does not name an item to change: give bus:<name>, event:<name>, "
+"parameter:<name>, sound:<name> or effect:<bus>:<number>"
+msgstr ""
+"{given} ne nomme pas un élément à modifier : donnez bus:<nom>, event:<nom>, "
+"parameter:<nom>, sound:<nom> ou effect:<bus>:<numéro>"
+
+#: src/options.rs
+#, rust-format
+msgid ""
+"{given} is not a valid time to wait: give a number of seconds, at most 3600"
+msgstr ""
+"{given} n’est pas un temps d’attente valable : donnez un nombre de secondes, "
+"au plus 3600"
+
+#: src/options.rs
+#, rust-format
+msgid "{other} is not a known option"
+msgstr "{other} n’est pas une option connue"
+
+#: src/options.rs
+msgid "give only one description file"
+msgstr "donnez un seul fichier de description"
+
+#: src/options.rs
+msgid "--new needs the name of the file to create"
+msgstr "--new a besoin du nom du fichier à créer"
+
+#: src/options.rs
+#, rust-format
+msgid "{option} needs a description file"
+msgstr "{option} a besoin d’un fichier de description"
+
+#: src/plan.rs
+msgid "at the place of the listener"
+msgstr "à la place de l’auditeur"
+
+#: src/plan.rs
+msgid "directly in front"
+msgstr "droit devant"
+
+#: src/plan.rs
+msgid "directly behind"
+msgstr "droit derrière"
+
+#: src/plan.rs
+#, rust-format
+msgid "{degrees:.0}° to the right"
+msgstr "{degrees:.0}° à droite"
+
+#: src/plan.rs
+#, rust-format
+msgid "{degrees:.0}° to the left"
+msgstr "{degrees:.0}° à gauche"
+
+#: src/plan.rs
+#, rust-format
+msgid "at a distance of {distance:.1}, {way}"
+msgstr "à une distance de {distance:.1}, {way}"
+
+#: src/plan.rs
+#, rust-format
+msgid "{count:.1} semitones higher"
+msgstr "{count:.1} demi-tons plus haut"
+
+#: src/plan.rs
+#, rust-format
+msgid "{count:.1} semitones lower"
+msgstr "{count:.1} demi-tons plus bas"
+
+#: src/session.rs
+msgid "streamed"
+msgstr "lu en flux"
+
+#: src/session.rs
+#, rust-format
+msgid "at most {n} voice heard"
+msgid_plural "at most {n} voices heard"
+msgstr[0] "au plus {n} voix entendue"
+msgstr[1] "au plus {n} voix entendues"
+
+#: src/session.rs
+#, rust-format
+msgid "sends to {to} at {gain}"
+msgstr "envoie vers {to} à {gain}"
+
+#: src/session.rs
+#, rust-format
+msgid "{kind} filter at {frequency} Hz"
+msgstr "filtre {kind} à {frequency} Hz"
+
+#: src/session.rs
+#, rust-format
+msgid "delay of {time} s"
+msgstr "écho de {time} s"
+
+#: src/session.rs
+#, rust-format
+msgid "reverb of {time} s"
+msgstr "réverbération de {time} s"
+
+#: src/session.rs
+#, rust-format
+msgid "compressor above {level} dB, {ratio}:1"
+msgstr "compresseur au-dessus de {level} dB, {ratio}:1"
+
+#: src/session.rs
+#, rust-format
+msgid "limiter at {level} dB"
+msgstr "limiteur à {level} dB"
+
+#: src/session.rs
+msgid "effect"
+msgstr "effet"
+
+#. Translators: this is a kind of filter, as are the six texts after it.
+#: src/session.rs
+msgid "low pass"
+msgstr "passe-bas"
+
+#: src/session.rs
+msgid "band pass"
+msgstr "passe-bande"
+
+#: src/session.rs
+msgid "notch"
+msgstr "coupe-bande"
+
+#: src/session.rs
+msgid "peak"
+msgstr "en cloche"
+
+#: src/session.rs
+msgid "low shelf"
+msgstr "en plateau grave"
+
+#: src/session.rs
+msgid "high shelf"
+msgstr "en plateau aigu"
+
+#. Translators: this is how the volume goes down with the distance, as are the two texts after it.
+#: src/session.rs
+msgid "linear"
+msgstr "linéaire"
+
+#: src/session.rs
+msgid "squared"
+msgstr "au carré"
+
+#: src/session.rs
+msgid "inverse"
+msgstr "inverse"
+
+#: src/session.rs
+msgctxt "priority"
+msgid "lowest"
+msgstr "la plus basse"
+
+#: src/session.rs
+msgctxt "priority"
+msgid "low"
+msgstr "basse"
+
+#: src/session.rs
+msgctxt "priority"
+msgid "normal"
+msgstr "normale"
+
+#: src/session.rs
+msgctxt "priority"
+msgid "highest"
+msgstr "la plus haute"
+
+#: src/session.rs
+msgid "filter frequency"
+msgstr "fréquence du filtre"
+
+#: src/session.rs
+msgid "filter q"
+msgstr "q du filtre"
+
+#: src/session.rs
+msgid "filter gain db"
+msgstr "gain du filtre"
+
+#: src/session.rs
+msgid "delay time"
+msgstr "temps de l’écho"
+
+#: src/session.rs
+msgid "delay feedback"
+msgstr "réinjection de l’écho"
+
+#: src/session.rs
+msgid "delay dry"
+msgstr "son direct de l’écho"
+
+#: src/session.rs
+msgid "delay wet"
+msgstr "son traité de l’écho"
+
+#: src/session.rs
+msgid "reverb decay"
+msgstr "déclin de la réverbération"
+
+#: src/session.rs
+msgid "reverb damping"
+msgstr "amortissement de la réverbération"
+
+#: src/session.rs
+msgid "reverb dry"
+msgstr "son direct de la réverbération"
+
+#: src/session.rs
+msgid "reverb wet"
+msgstr "son traité de la réverbération"
+
+#: src/session.rs
+msgid "compressor threshold db"
+msgstr "seuil du compresseur"
+
+#: src/session.rs
+msgid "compressor ratio"
+msgstr "taux du compresseur"
+
+#: src/session.rs
+msgid "compressor knee db"
+msgstr "douceur du seuil du compresseur"
+
+#: src/session.rs
+msgid "compressor attack"
+msgstr "attaque du compresseur"
+
+#: src/session.rs
+msgid "compressor release"
+msgstr "relâchement du compresseur"
+
+#: src/session.rs
+msgid "compressor makeup db"
+msgstr "compensation du compresseur"
+
+#: src/session.rs
+msgid "limiter ceiling db"
+msgstr "plafond du limiteur"
+
+#: src/session.rs
+msgid "limiter release"
+msgstr "relâchement du limiteur"
+
+#: src/session.rs
+#, rust-format
+msgid "{first}, {second} and {count} others"
+msgstr "{first}, {second} et {count} autres"
+
+#: src/session.rs
+#, rust-format
+msgid "looping from {start} s"
+msgstr "en boucle à partir de {start} s"
+
+#: src/session.rs
+#, rust-format
+msgid "looping from {start} s to {end} s"
+msgstr "en boucle de {start} s à {end} s"
+
+#: src/session.rs
+#, rust-format
+msgid "at most {limit} at the same time"
+msgstr "au plus {limit} en même temps"
+
+#: src/session.rs
+msgid "lowest priority"
+msgstr "priorité la plus basse"
+
+#: src/session.rs
+msgid "low priority"
+msgstr "priorité basse"
+
+#: src/session.rs
+msgid "high priority"
+msgstr "priorité haute"
+
+#: src/session.rs
+msgid "highest priority"
+msgstr "priorité la plus haute"
+
+#: src/session.rs
+#, rust-format
+msgid "fade-in {time} s"
+msgstr "fondu d’entrée {time} s"
+
+#: src/session.rs
+#, rust-format
+msgid "fade-out {time} s"
+msgstr "fondu de sortie {time} s"
+
+#: src/session.rs
+#, rust-format
+msgid "heard up to distance {distance}"
+msgstr "entendu jusqu’à la distance {distance}"
+
+#: src/session.rs src/tuned.rs
+#, rust-format
+msgid "gain of {bus}"
+msgstr "gain de {bus}"
+
+#: src/session.rs
+#, rust-format
+msgid "gain of {event}"
+msgstr "gain de {event}"
+
+#: src/session.rs
+#, rust-format
+msgid "pitch of {event}"
+msgstr "hauteur de {event}"
+
+#: src/session.rs
+#, rust-format
+msgid "{setting} of {bus}"
+msgstr "{setting} de {bus}"
+
+#: src/session.rs
+#, rust-format
+msgid "{n} bus"
+msgid_plural "{n} buses"
+msgstr[0] "{n} bus"
+msgstr[1] "{n} bus"
+
+#: src/session.rs
+#, rust-format
+msgid "{n} parameter"
+msgid_plural "{n} parameters"
+msgstr[0] "{n} paramètre"
+msgstr[1] "{n} paramètres"
+
+#: src/session.rs
+#, rust-format
+msgid "{n} curve"
+msgid_plural "{n} curves"
+msgstr[0] "{n} courbe"
+msgstr[1] "{n} courbes"
+
+#: src/session.rs
+#, rust-format
+msgid "{n} byte"
+msgid_plural "{n} bytes"
+msgstr[0] "{n} octet"
+msgstr[1] "{n} octets"
+
+#: src/session.rs
+#, rust-format
+msgid "{size:.1} MB"
+msgstr "{size:.1} Mo"
+
+#: src/session.rs
+msgid "the sound could not be read to the end"
+msgstr "le son n’a pas pu être lu jusqu’à la fin"
+
+#: src/session.rs
+#, rust-format
+msgid "cannot start to read the sound: {error}"
+msgstr "impossible de commencer à lire le son : {error}"
+
+#: src/session.rs
+#, rust-format
+msgid "cannot read \"{file}\": {error}"
+msgstr "impossible de lire « {file} » : {error}"
+
+#: src/session.rs
+#, rust-format
+msgid "cannot create \"{file}\": this file already exists"
+msgstr "impossible de créer « {file} » : ce fichier existe déjà"
+
+#: src/session.rs
+#, rust-format
+msgid "cannot write \"{file}\": {error}"
+msgstr "impossible d’écrire « {file} » : {error}"
+
+#: src/session.rs
+msgid "no description is open"
+msgstr "aucune description n’est ouverte"
+
+#: src/session.rs
+msgid "this is the file of the description"
+msgstr "c’est le fichier de la description"
+
+#: src/session.rs
+#, rust-format
+msgid "{named} cannot be named from the new folder"
+msgstr "{named} ne peut pas être nommé depuis le nouveau dossier"
+
+#: src/shape.rs
+msgid "this is not a WAV file or an Ogg Vorbis file"
+msgstr "ce n’est ni un fichier WAV ni un fichier Ogg Vorbis"
+
+#: src/shape.rs
+#, rust-format
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} canal"
+msgstr[1] "{n} canaux"
+
+#: src/shape.rs src/ui.rs
+#, rust-format
+msgid "{rate} Hz"
+msgstr "{rate} Hz"
+
+#: src/shape.rs
+#, rust-format
+msgid "{seconds:.2} s"
+msgstr "{seconds:.2} s"
+
+#: src/shape.rs
+#, rust-format
+msgid "{seconds:.1} s"
+msgstr "{seconds:.1} s"
+
+#: src/shape.rs src/watch.rs
+#, rust-format
+msgid "{minutes} min {seconds:02} s"
+msgstr "{minutes} min {seconds:02} s"
+
+#: src/shape.rs src/watch.rs
+#, rust-format
+msgid "{hours} h {minutes:02} min"
+msgstr "{hours} h {minutes:02} min"
+
+#: src/structure.rs
+#, rust-format
+msgid "This also removed {what}."
+msgstr "Ont aussi été retirés : {what}."
+
+#: src/structure.rs
+#, rust-format
+msgid "This also removed {what} and {last}."
+msgstr "Ont aussi été retirés : {what} et {last}."
+
+#: src/structure.rs
+msgid "Undo (Ctrl+Z) brings everything back."
+msgstr "Annuler (Ctrl+Z) fait tout revenir."
+
+#: src/structure.rs src/ui.rs
+#, rust-format
+msgid "{file} has a name that cannot be written in a description."
+msgstr "{file} a un nom qui ne peut pas être écrit dans une description."
+
+#: src/structure.rs
+msgid "No sound file was dropped."
+msgstr "Aucun fichier de son n’a été déposé."
+
+#: src/structure.rs
+#, rust-format
+msgid "This bank has no event named {event}."
+msgstr "Cette banque n’a pas d’événement nommé {event}."
+
+#: src/structure.rs
+#, rust-format
+msgid "The event {event} already plays these sounds."
+msgstr "L’événement {event} joue déjà ces sons."
+
+#: src/structure.rs
+#, rust-format
+msgid "{n} binding of a parameter"
+msgid_plural "{n} bindings of parameters"
+msgstr[0] "{n} liaison d’un paramètre"
+msgstr[1] "{n} liaisons de paramètres"
+
+#: src/structure.rs
+#, rust-format
+msgid "{n} send to this bus"
+msgid_plural "{n} sends to this bus"
+msgstr[0] "{n} envoi vers ce bus"
+msgstr[1] "{n} envois vers ce bus"
+
+#: src/structure.rs
+#, rust-format
+msgid "The buses and the events that played into this bus now play into {now}."
+msgstr ""
+"Les bus et les événements qui jouaient dans ce bus jouent maintenant dans "
+"{now}."
+
+#: src/structure.rs
+#, rust-format
+msgid "The gain of {sound} is now {gain:.2}."
+msgstr "Le gain de {sound} est maintenant {gain:.2}."
+
+#: src/structure.rs
+#, rust-format
+msgid "{n} binding of this parameter"
+msgid_plural "{n} bindings of this parameter"
+msgstr[0] "{n} liaison de ce paramètre"
+msgstr[1] "{n} liaisons de ce paramètre"
+
+#: src/structure.rs
+#, rust-format
+msgid "its use in {n} event"
+msgid_plural "its use in {n} events"
+msgstr[0] "son emploi dans {n} événement"
+msgstr[1] "son emploi dans {n} événements"
+
+#: src/structure.rs
+msgid "An event needs a name."
+msgstr "Un événement doit avoir un nom."
+
+#: src/structure.rs
+msgid "A parameter needs a name."
+msgstr "Un paramètre doit avoir un nom."
+
+#: src/structure.rs
+msgid "A sound needs a name."
+msgstr "Un son doit avoir un nom."
+
+#: src/structure.rs
+msgid "A bus needs a name."
+msgstr "Un bus doit avoir un nom."
+
+#: src/structure.rs
+#, rust-format
+msgid "There is already an event named {to}."
+msgstr "Il y a déjà un événement nommé {to}."
+
+#: src/structure.rs
+#, rust-format
+msgid "There is already a parameter named {to}."
+msgstr "Il y a déjà un paramètre nommé {to}."
+
+#: src/structure.rs
+#, rust-format
+msgid "There is already a sound named {to}."
+msgstr "Il y a déjà un son nommé {to}."
+
+#: src/structure.rs
+#, rust-format
+msgid "There is already a bus named {to}."
+msgstr "Il y a déjà un bus nommé {to}."
+
+#: src/structure.rs
+msgid "a filter"
+msgstr "un filtre"
+
+#: src/structure.rs
+msgid "a delay"
+msgstr "un écho"
+
+#: src/structure.rs
+msgid "a reverb"
+msgstr "une réverbération"
+
+#: src/structure.rs
+msgid "a compressor"
+msgstr "un compresseur"
+
+#: src/structure.rs
+msgid "a limiter"
+msgstr "un limiteur"
+
+#: src/structure.rs
+#, rust-format
+msgid "the gain of {bus}"
+msgstr "gain de {bus}"
+
+#: src/structure.rs
+#, rust-format
+msgid "the gain of {event}"
+msgstr "gain de {event}"
+
+#: src/structure.rs
+#, rust-format
+msgid "the pitch of {event}"
+msgstr "hauteur de {event}"
+
+#: src/structure.rs
+#, rust-format
+msgid "the {setting} of {bus}, effect {number}"
+msgstr "{setting} de {bus}, effet {number}"
+
+#: src/structure.rs
+#, rust-format
+msgid "the {setting} of {bus}"
+msgstr "{setting} de {bus}"
+
+#: src/take.rs
+#, rust-format
+msgid "{seconds:.1} seconds"
+msgstr "{seconds:.1} secondes"
+
+#: src/take.rs
+#, rust-format
+msgid "{minutes} minutes and {seconds} seconds"
+msgstr "{minutes} minutes et {seconds} secondes"
+
+#: src/tuned.rs
+#, rust-format
+msgid "{what}: {game} in the game, {described} in the description"
+msgstr "{what} : {game} dans le jeu, {described} dans la description"
+
+#: src/tuned.rs
+#, rust-format
+msgid "{setting} of the {effect} of {bus} (effect {number})"
+msgstr "{setting}, {effect} de {bus} (effet {number})"
+
+#: src/ui.rs
+msgid "Sound files (*.wav, *.ogg)"
+msgstr "Fichiers de sons (*.wav, *.ogg)"
+
+#: src/ui.rs
+msgid "All files"
+msgstr "Tous les fichiers"
+
+#: src/ui.rs
+msgid "Open"
+msgstr "Ouvrir"
+
+#: src/ui.rs
+msgid "Open the description of a bank (Ctrl+O)"
+msgstr "Ouvrir la description d’une banque (Ctrl+O)"
+
+#: src/ui.rs
+msgid "Create a new bank (Ctrl+N)"
+msgstr "Créer une nouvelle banque (Ctrl+N)"
+
+#: src/ui.rs
+msgid "Read the description again from its file (Ctrl+R)"
+msgstr "Relire la description depuis son fichier (Ctrl+R)"
+
+#: src/ui.rs
+msgid "Write the description to its file (Ctrl+S)"
+msgstr "Écrire la description dans son fichier (Ctrl+S)"
+
+#: src/ui.rs
+msgid "Undo the last change (Ctrl+Z)"
+msgstr "Annuler la dernière modification (Ctrl+Z)"
+
+#: src/ui.rs
+msgid "Redo the change that was undone (Ctrl+Shift+Z)"
+msgstr "Rétablir la modification annulée (Ctrl+Maj+Z)"
+
+#: src/ui.rs
+msgid ""
+"Make the file of the bank, for a game to load (Ctrl+B, or Ctrl+Shift+B to "
+"choose another file)"
+msgstr ""
+"Fabriquer le fichier de la banque, que le jeu charge (Ctrl+B, ou Ctrl+Maj+B "
+"pour choisir un autre fichier)"
+
+#: src/ui.rs
+msgid ""
+"The address of the game: a machine and a port. A game uses 127.0.0.1:7979 if "
+"it was not given another address."
+msgstr ""
+"L’adresse du jeu : une machine et un port. Un jeu utilise 127.0.0.1:7979 si "
+"on ne lui a pas donné une autre adresse."
+
+#: src/ui.rs
+msgid "The address of the game"
+msgstr "L’adresse du jeu"
+
+#: src/ui.rs
+msgid "Watch"
+msgstr "Observer"
+
+#: src/ui.rs
+msgid "Watch a running game at"
+msgstr "Observer un jeu en marche à l’adresse"
+
+#: src/ui.rs
+msgid "Watch a running game (Ctrl+G)"
+msgstr "Observer un jeu en marche (Ctrl+G)"
+
+#: src/ui.rs
+msgid "Stop all sounds (Escape)"
+msgstr "Arrêter tous les sons (Échap)"
+
+#: src/ui.rs
+msgid "Volume"
+msgstr "Volume"
+
+#: src/ui.rs
+msgid ""
+"Record what the studio plays. Press again to stop, and to write what was "
+"recorded as a WAV file (Ctrl+Shift+R)."
+msgstr ""
+"Enregistrer ce que joue le studio. Appuyez de nouveau pour arrêter, et pour "
+"écrire l’enregistrement dans un fichier WAV (Ctrl+Maj+R)."
+
+#: src/ui.rs
+msgid "Record what the studio plays"
+msgstr "Enregistrer ce que joue le studio"
+
+#: src/ui.rs
+msgid "Close this message"
+msgstr "Fermer ce message"
+
+#: src/ui.rs
+msgid "No bank is open"
+msgstr "Aucune banque n’est ouverte"
+
+#: src/ui.rs
+msgid ""
+"Open the description of a sound bank to play its events,\n"
+"to move its parameters and to see its buses.\n"
+"You can also create a new bank, or watch a running game."
+msgstr ""
+"Ouvrez la description d’une banque de sons pour jouer ses événements,\n"
+"pour bouger ses paramètres et pour voir ses bus.\n"
+"Vous pouvez aussi créer une nouvelle banque, ou observer un jeu en marche."
+
+#: src/ui.rs
+msgid "Open a description…"
+msgstr "Ouvrir une description…"
+
+#: src/ui.rs
+msgid "Create a new bank…"
+msgstr "Créer une nouvelle banque…"
+
+#: src/ui.rs
+msgid "Watch a game…"
+msgstr "Observer un jeu…"
+
+#: src/ui.rs
+msgid "Add a bus"
+msgstr "Ajouter un bus"
+
+#: src/ui.rs
+msgid "Add an event"
+msgstr "Ajouter un événement"
+
+#: src/ui.rs
+msgid "Add a parameter"
+msgstr "Ajouter un paramètre"
+
+#: src/ui.rs
+msgid "Add sounds from files"
+msgstr "Ajouter des sons depuis des fichiers"
+
+#: src/ui.rs
+msgid ""
+"The place of the source of the sounds and the place of the listener, seen "
+"from above. At the start, the listener is in the middle and looks toward the "
+"top. Drag a source or the listener with the mouse. When there are several "
+"sources, a press on a source chooses it, and so does the key of its number. "
+"The arrow keys move the chosen source, and they move the listener when Shift "
+"is held down. To turn the listener toward a place, press the right button of "
+"the mouse on that place, or press Ctrl with the Left and Right keys. Turn "
+"the wheel of the mouse, or press + and -, to see the plan from nearer or "
+"from further away."
+msgstr ""
+"La place de la source des sons et la place de l’auditeur, vues d’en haut. Au "
+"départ, l’auditeur est au milieu et regarde vers le haut. Déplacez une "
+"source ou l’auditeur avec la souris. Quand il y a plusieurs sources, un clic "
+"sur une source la choisit, et la touche de son numéro aussi. Les flèches "
+"déplacent la source choisie, et elles déplacent l’auditeur quand la touche "
+"Maj est enfoncée. Pour tourner l’auditeur vers un endroit, cliquez sur cet "
+"endroit avec le bouton droit de la souris, ou appuyez sur Ctrl avec les "
+"flèches gauche et droite. Tournez la molette de la souris, ou appuyez sur + "
+"et -, pour voir le plan de plus près ou de plus loin."
+
+#: src/ui.rs
+msgid "The places of the source and of the listener"
+msgstr "Les places de la source et de l’auditeur"
+
+#: src/ui.rs
+msgid "Put the source back at the place of the listener (Home)"
+msgstr "Remettre la source à la place de l’auditeur (Début)"
+
+#: src/ui.rs
+msgid "Show the plan from nearer, to see better what is near the listener (+)"
+msgstr ""
+"Montrer le plan de plus près, pour mieux voir ce qui est près de l’auditeur "
+"(+)"
+
+#: src/ui.rs
+msgid "Show more of the plan (-)"
+msgstr "Montrer une plus grande partie du plan (-)"
+
+#: src/ui.rs
+msgid "moves past at"
+msgstr "passe à"
+
+#: src/ui.rs
+msgid ""
+"The source moves by itself in a straight line through its place, from one "
+"edge of the plan to the other edge and back. A sound from the source has a "
+"higher pitch when the source comes nearer, and a lower pitch when the source "
+"goes away."
+msgstr ""
+"La source se déplace toute seule en ligne droite et passe par sa place, d’un "
+"bord du plan à l’autre, puis revient. Un son de la source est plus aigu "
+"quand la source s’approche, et plus grave quand elle s’éloigne."
+
+#: src/ui.rs
+msgid "The speed of the source, in units of the bank per second."
+msgstr "La vitesse de la source, en unités de la banque par seconde."
+
+#: src/ui.rs
+msgid "The speed of the source"
+msgstr "La vitesse de la source"
+
+#: src/ui.rs
+msgid "per second"
+msgstr "par seconde"
+
+#: src/ui.rs
+msgid ""
+"The speed of sound, in units of the bank per second. It is 343 in an engine "
+"that was told nothing: the speed of sound in air, when the unit is the "
+"metre. Give the speed that the game gives to its engine. With a lower speed "
+"of sound, a source that moves is heard still higher and still lower."
+msgstr ""
+"La vitesse du son, en unités de la banque par seconde. Elle vaut 343 dans un "
+"moteur à qui on n’a rien dit : c’est la vitesse du son dans l’air, quand "
+"l’unité est le mètre. Donnez la vitesse que le jeu donne à son moteur. Avec "
+"une vitesse du son plus basse, une source qui se déplace est entendue encore "
+"plus aiguë et encore plus grave."
+
+#: src/ui.rs
+msgid "The speed of sound"
+msgstr "La vitesse du son"
+
+#: src/ui.rs
+msgid "speed of sound"
+msgstr "vitesse du son"
+
+#: src/ui.rs
+msgid ""
+"The direction that the listener faces, in degrees. 0 is the top of the plan, "
+"90 is the right of the plan, -90 is the left of the plan, and 180 is the "
+"bottom of the plan. What is on the right of the listener is heard on the "
+"right."
+msgstr ""
+"La direction dans laquelle l’auditeur regarde, en degrés. 0 est le haut du "
+"plan, 90 est la droite du plan, -90 est la gauche du plan, et 180 est le bas "
+"du plan. Ce qui est à droite de l’auditeur est entendu à droite."
+
+#: src/ui.rs
+msgid "The direction that the listener faces"
+msgstr "La direction dans laquelle l’auditeur regarde"
+
+#: src/ui.rs
+msgid ""
+"Put the listener back in the middle of the plan, facing the top (Shift+Home)"
+msgstr "Remettre l’auditeur au milieu du plan, tourné vers le haut (Maj+Début)"
+
+#: src/ui.rs
+msgid "listener faces"
+msgstr "l’auditeur regarde à"
+
+#: src/ui.rs
+msgid "degrees"
+msgstr "degrés"
+
+#: src/ui.rs
+msgid "Occlusion"
+msgstr "Occlusion"
+
+#: src/ui.rs
+msgid ""
+"How much the source is hidden, for example behind a wall. The sound is "
+"quieter and has fewer high frequencies. The sound that the source sends to "
+"other buses changes in the same way."
+msgstr ""
+"À quel point la source est cachée, par exemple derrière un mur. Le son est "
+"moins fort et il a moins d’aigus. Le son que la source envoie vers d’autres "
+"bus change de la même façon."
+
+#: src/ui.rs
+msgid "Obstruction"
+msgstr "Obstruction"
+
+#: src/ui.rs
+msgid ""
+"How much an object in the same room is between the source and the listener. "
+"Only the direct sound is reduced. The sound that the source sends to other "
+"buses does not change."
+msgstr ""
+"À quel point un objet de la même pièce est entre la source et l’auditeur. "
+"Seul le son direct est réduit. Le son que la source envoie vers d’autres bus "
+"ne change pas."
+
+#: src/ui.rs
+msgid "occlusion"
+msgstr "occlusion"
+
+#: src/ui.rs
+msgid "obstruction"
+msgstr "obstruction"
+
+#: src/ui.rs
+msgid "Add one more source, at the place of the listener"
+msgstr "Ajouter une source, à la place de l’auditeur"
+
+#: src/ui.rs
+msgid "Remove the chosen source, and stop what plays from it"
+msgstr "Retirer la source choisie, et arrêter ce qui y joue"
+
+#: src/ui.rs
+msgid "Sources"
+msgstr "Sources"
+
+#: src/ui.rs
+msgid "Buses"
+msgstr "Bus"
+
+#: src/ui.rs
+msgid "Find an event, a parameter or a sound (Ctrl+F)"
+msgstr "Chercher… (Ctrl+F)"
+
+#: src/ui.rs
+msgid "Find an event, a parameter or a sound"
+msgstr "Chercher un événement, un paramètre ou un son"
+
+#: src/ui.rs
+msgid "playing"
+msgstr "en lecture"
+
+#: src/ui.rs
+msgid "Show only the events and the sounds that play at this moment"
+msgstr "Montrer seulement les événements et les sons qui jouent en ce moment"
+
+#: src/ui.rs
+msgid "Events"
+msgstr "Événements"
+
+#: src/ui.rs
+msgid "Parameters"
+msgstr "Paramètres"
+
+#: src/ui.rs
+msgid "Sounds"
+msgstr "Sons"
+
+#: src/ui.rs
+msgid "Close"
+msgstr "Fermer"
+
+#: src/ui.rs
+msgid "Stop watching"
+msgstr "Ne plus observer"
+
+#: src/ui.rs
+msgid "Stop watching the game and go back to the bank"
+msgstr "Ne plus observer le jeu et revenir à la banque"
+
+#: src/ui.rs
+msgid "mixing uses"
+msgstr "le mixage prend"
+
+#: src/ui.rs
+msgid "voices"
+msgstr "voix"
+
+#: src/ui.rs
+msgid "waiting commands"
+msgstr "commandes en attente"
+
+#: src/ui.rs
+msgid "device"
+msgstr "périphérique"
+
+#: src/ui.rs
+msgid "Not as the description says"
+msgstr "Différent de la description"
+
+#: src/ui.rs
+msgid "Engine"
+msgstr "Moteur"
+
+#: src/ui.rs
+msgid "Events playing"
+msgstr "Événements en lecture"
+
+#: src/ui.rs
+msgid ""
+"The part of the time that mixing used, over all the history that is kept. "
+"Click or drag to see the game at an earlier moment, or use the arrow keys. "
+"The End key goes back to the present."
+msgstr ""
+"La part du temps que le mixage a prise, sur tout l’historique gardé. Cliquez "
+"ou glissez pour voir le jeu à un moment passé, ou utilisez les flèches. La "
+"touche Fin revient au présent."
+
+#: src/ui.rs
+msgid "The moment of the game that is shown"
+msgstr "Le moment du jeu qui est montré"
+
+#: src/ui.rs
+msgid "Now"
+msgstr "Maintenant"
+
+#: src/ui.rs
+msgid "Go back to the present (End)"
+msgstr "Revenir au présent (Fin)"
+
+#: src/ui.rs
+msgid "Save the history…"
+msgstr "Enregistrer l’historique…"
+
+#: src/ui.rs
+msgid ""
+"Write the history of the game to a file. You can open the file later, or on "
+"another machine."
+msgstr ""
+"Écrire l’historique du jeu dans un fichier. Vous pourrez ouvrir ce fichier "
+"plus tard, ou sur une autre machine."
+
+#: src/ui.rs
+msgid "The part of the time that mixing used, during the last 30 seconds"
+msgstr ""
+"La part du temps que le mixage a prise, pendant les 30 dernières secondes"
+
+#: src/ui.rs
+msgid "The master cannot be heard alone."
+msgstr "Le master ne peut pas être écouté seul."
+
+#: src/ui.rs
+#, rust-format
+msgid "This bank has no bus named {name}."
+msgstr "Cette banque n’a pas de bus nommé {name}."
+
+#: src/ui.rs
+#, rust-format
+msgid "This bank has no event named {name}."
+msgstr "Cette banque n’a pas d’événement nommé {name}."
+
+#: src/ui.rs
+#, rust-format
+msgid "This bank has no sound named {name}."
+msgstr "Cette banque n’a pas de son nommé {name}."
+
+#: src/ui.rs
+msgid "This bank does not have the item that --edit names."
+msgstr "Cette banque n’a pas l’élément que --edit nomme."
+
+#: src/ui.rs
+#, rust-format
+msgid "cannot write the picture to {file}: {error}"
+msgstr "impossible d’écrire l’image dans {file} : {error}"
+
+#: src/ui.rs
+msgid "Bank descriptions (*.ron)"
+msgstr "Descriptions de banques (*.ron)"
+
+#: src/ui.rs
+msgid "History of a game (*.profiles)"
+msgstr "Historique d’un jeu (*.profiles)"
+
+#: src/ui.rs
+msgid "Open the description of a bank, or the history of a game"
+msgstr "Ouvrir la description d’une banque, ou l’historique d’un jeu"
+
+#: src/ui.rs
+#, rust-format
+msgid "Reading the sounds of {name}: {done} of {total}."
+msgstr "Lecture des sons de {name} : {done} sur {total}."
+
+#: src/ui.rs
+msgid "Save the history of the game"
+msgstr "Enregistrer l’historique du jeu"
+
+#: src/ui.rs
+#, rust-format
+msgid "The history of the game, {long} long, is saved in {name}."
+msgstr "L’historique du jeu, long de {long}, est enregistré dans {name}."
+
+#: src/ui.rs
+#, rust-format
+msgid "Cannot write {name}: {error}"
+msgstr "Impossible d’écrire {name} : {error}"
+
+#: src/ui.rs
+msgid "Create a new bank"
+msgstr "Créer une nouvelle banque"
+
+#: src/ui.rs
+msgid "Create"
+msgstr "Créer"
+
+#: src/ui.rs
+#, rust-format
+msgid ""
+"Another program changed {file}, and the bank was also changed here. Save "
+"(Ctrl+S) to keep the changes made here, or read the file again (Ctrl+R) to "
+"take the changes of the other program."
+msgstr ""
+"Un autre programme a modifié {file}, et la banque a aussi été modifiée ici. "
+"Enregistrez (Ctrl+S) pour garder les modifications faites ici, ou relisez le "
+"fichier (Ctrl+R) pour prendre celles de l’autre programme."
+
+#: src/ui.rs
+#, rust-format
+msgid "Cannot save {file}: {error}"
+msgstr "Impossible d’enregistrer {file} : {error}"
+
+#: src/ui.rs
+msgid "Save the description under another name"
+msgstr "Enregistrer la description sous un autre nom"
+
+#: src/ui.rs
+#, rust-format
+msgid ""
+"The description is now in {name}, in another folder. It names the files of "
+"its sounds from there, and the changes from before can no longer be undone."
+msgstr ""
+"La description est maintenant dans {name}, dans un autre dossier. Elle nomme "
+"les fichiers de ses sons depuis ce dossier, et les modifications d’avant ne "
+"peuvent plus être annulées."
+
+#: src/ui.rs
+#, rust-format
+msgid "The description is now in {name}."
+msgstr "La description est maintenant dans {name}."
+
+#: src/ui.rs
+#, rust-format
+msgid "Cannot save in {name}: {error}"
+msgstr "Impossible d’enregistrer dans {name} : {error}"
+
+#: src/ui.rs
+msgid "Open a bank or create one, and then record what it plays."
+msgstr "Ouvrez une banque ou créez-en une, puis enregistrez ce qu’elle joue."
+
+#: src/ui.rs
+msgid "Sound (*.wav)"
+msgstr "Son (*.wav)"
+
+#: src/ui.rs
+msgid "Write what was recorded"
+msgstr "Écrire l’enregistrement"
+
+#: src/ui.rs
+msgid "Write"
+msgstr "Écrire"
+
+#: src/ui.rs
+msgid "What was recorded is not kept, because no file was chosen."
+msgstr ""
+"L’enregistrement n’est pas gardé, parce qu’aucun fichier n’a été choisi."
+
+#: src/ui.rs
+#, rust-format
+msgid "{name} holds what was recorded: {what}."
+msgstr "{name} contient l’enregistrement : {what}."
+
+#: src/ui.rs
+msgid "Sound bank (*.bank)"
+msgstr "Banque de sons (*.bank)"
+
+#: src/ui.rs
+msgid "Make the file of the bank"
+msgstr "Fabriquer le fichier de la banque"
+
+#: src/ui.rs
+msgid "Make"
+msgstr "Fabriquer"
+
+#: src/ui.rs
+#, rust-format
+msgid ""
+"The bank is in {name}: {what}. It holds the changes that are not saved yet."
+msgstr ""
+"La banque est dans {name} : {what}. Elle contient les modifications qui ne "
+"sont pas encore enregistrées."
+
+#: src/ui.rs
+#, rust-format
+msgid "The bank is in {name}: {what}."
+msgstr "La banque est dans {name} : {what}."
+
+#: src/ui.rs
+#, rust-format
+msgid "Cannot make {name}: {error}"
+msgstr "Impossible de fabriquer {name} : {error}"
+
+#: src/ui.rs
+#, rust-format
+msgid "Save the changes to {file}?"
+msgstr "Enregistrer les modifications de {file} ?"
+
+#: src/ui.rs
+msgid "The changes are not written to the file yet."
+msgstr "Les modifications ne sont pas encore écrites dans le fichier."
+
+#: src/ui.rs
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/ui.rs
+msgid "Do not save"
+msgstr "Ne pas enregistrer"
+
+#: src/ui.rs
+msgid "Add sounds to the bank"
+msgstr "Ajouter des sons à la banque"
+
+#: src/ui.rs
+msgid "None of these files is a sound file (.wav or .ogg)."
+msgstr "Aucun de ces fichiers n’est un fichier de son (.wav ou .ogg)."
+
+#: src/ui.rs
+msgid "Open a bank or create one, and then drop sound files onto it."
+msgstr ""
+"Ouvrez une banque ou créez-en une, puis déposez-y des fichiers de sons."
+
+#: src/ui.rs
+#, rust-format
+msgid "{n} file was left out, because it is not a sound file."
+msgid_plural "{n} files were left out, because they are not sound files."
+msgstr[0] ""
+"{n} fichier a été laissé de côté, parce que ce n’est pas un fichier de son."
+msgstr[1] ""
+"{n} fichiers ont été laissés de côté, parce que ce ne sont pas des fichiers "
+"de sons."
+
+#: src/ui.rs
+msgid "Choose the file of the sound"
+msgstr "Choisir le fichier du son"
+
+#: src/ui.rs
+#, rust-format
+msgid "Remove: {what}"
+msgstr "Retirer : {what}"
+
+#: src/ui.rs
+#, rust-format
+msgid "Hear this sound alone, with its own gain ({what})"
+msgstr "Écouter ce son seul, avec son propre gain ({what})"
+
+#: src/ui.rs
+msgid "Show or hide the sounds that this event plays"
+msgstr "Montrer ou cacher les sons que joue cet événement"
+
+#: src/ui.rs
+#, rust-format
+msgid "Choose another file in the place of this one ({what})"
+msgstr "Choisir un autre fichier à la place de celui-ci ({what})"
+
+#: src/ui.rs
+msgid "Press Enter to use this name"
+msgstr "Appuyez sur Entrée pour utiliser ce nom"
+
+#: src/ui.rs
+msgid "Use this name (Enter)"
+msgstr "Utiliser ce nom (Entrée)"
+
+#: src/ui.rs
+msgid "Turn the limit on or off"
+msgstr "Activer ou désactiver la limite"
+
+#: src/ui.rs
+msgid ""
+"The part that repeats. Drag its first line to move the place where it "
+"starts, or its last line to move the place where the sound goes back. While "
+"the event plays, press elsewhere to go on from there."
+msgstr ""
+"La partie qui se répète. Glissez sa première ligne pour changer l’endroit où "
+"elle commence, ou sa dernière ligne pour changer l’endroit où le son revient "
+"en arrière. Pendant que l’événement joue, cliquez ailleurs pour continuer à "
+"partir de là."
+
+#: src/ui.rs
+msgid "While the sound plays, press to go on from there."
+msgstr "Pendant que le son joue, cliquez pour continuer à partir de là."
+
+#: src/ui.rs
+msgid ""
+"Nothing plays here now: play the sound first, then press where it must go on."
+msgstr ""
+"Rien ne joue ici pour le moment : jouez d’abord le son, puis cliquez à "
+"l’endroit où il doit continuer."
+
+#: src/ui.rs
+msgid "The studio is reading this sound…"
+msgstr "Le studio lit ce son…"
+
+#: src/ui.rs
+#, rust-format
+msgid "{long} long, {part} repeats"
+msgstr "{long} en tout, répétition de {part}"
+
+#: src/ui.rs
+#, rust-format
+msgid "{long} long: the part starts after the end, so the whole sound repeats"
+msgstr ""
+"{long} en tout : la partie commence après la fin, donc tout le son se répète"
+
+#: src/ui.rs
+#, rust-format
+msgid "loudest level {loudest}"
+msgstr "niveau maximum {loudest}"
+
+#: src/ui.rs
+#, rust-format
+msgid "loudest level {loudest}, {level} with the gain"
+msgstr "niveau maximum {loudest}, {level} avec le gain"
+
+#: src/ui.rs
+#, rust-format
+msgid "This sound cannot be read: {why}"
+msgstr "Ce son ne peut pas être lu : {why}"
+
+#: src/ui.rs
+msgid "Bring this sound to the level of the others, with its gain"
+msgstr "Amener ce son au niveau des autres, avec son gain"
+
+#: src/ui.rs
+#, rust-format
+msgid "{far:.1} dB stronger than the middle of the sounds of this event."
+msgstr "{far:.1} dB plus fort que le milieu des sons de cet événement."
+
+#: src/ui.rs
+#, rust-format
+msgid "{far:.1} dB weaker than the middle of the sounds of this event."
+msgstr "{far:.1} dB plus faible que le milieu des sons de cet événement."
+
+#: src/ui.rs
+msgid ""
+"This is the power of the sound over its strongest tenth of a second, with "
+"the gain of the sound."
+msgstr ""
+"C’est la puissance du son sur son dixième de seconde le plus fort, avec le "
+"gain du son."
+
+#: src/ui.rs
+#, rust-format
+msgid "{n} stands apart"
+msgid_plural "{n} stand apart"
+msgstr[0] "{n} se démarque"
+msgstr[1] "{n} se démarquent"
+
+#: src/ui.rs
+msgid ""
+"Drag a point to move it. Press twice to add a point. Press the other button "
+"on a point to remove it. With the keys: the page keys choose a point, the "
+"arrows move it, Delete removes it."
+msgstr ""
+"Glissez un point pour le déplacer. Double-cliquez pour ajouter un point. "
+"Cliquez sur un point avec l’autre bouton pour le retirer. Au clavier : les "
+"touches Page choisissent un point, les flèches le déplacent, Suppr le retire."
+
+#: src/ui.rs
+#, rust-format
+msgid "at {input}: {output}"
+msgstr "à {input} : {output}"
+
+#: src/ui.rs
+#, rust-format
+msgid "point {number}: {input}, {output}"
+msgstr "point {number} : {input} ; {output}"
+
+#: src/ui.rs
+msgid "history of a game"
+msgstr "historique d’un jeu"
+
+#: src/ui.rs
+msgid "A game"
+msgstr "Un jeu"
+
+#: src/ui.rs
+msgid "No event plays at this moment."
+msgstr "Aucun événement ne joue en ce moment."
+
+#: src/ui.rs
+msgid "No parameter plays at this moment."
+msgstr "Aucun paramètre ne joue en ce moment."
+
+#: src/ui.rs
+msgid "No sound plays at this moment."
+msgstr "Aucun son ne joue en ce moment."
+
+#: src/ui.rs
+msgid "No event is found with these words."
+msgstr "Aucun événement ne correspond à ces mots."
+
+#: src/ui.rs
+msgid "No parameter is found with these words."
+msgstr "Aucun paramètre ne correspond à ces mots."
+
+#: src/ui.rs
+msgid "No sound is found with these words."
+msgstr "Aucun son ne correspond à ces mots."
+
+#: src/ui.rs
+#, rust-format
+msgid "{n} thing to check in this bank"
+msgid_plural "{n} things to check in this bank"
+msgstr[0] "{n} chose à vérifier dans cette banque"
+msgstr[1] "{n} choses à vérifier dans cette banque"
+
+#: src/ui.rs
+#, rust-format
+msgid "Open: {what}"
+msgstr "Ouvrir : {what}"
+
+#: src/ui.rs
+msgid "bus"
+msgstr "bus"
+
+#: src/ui.rs
+msgid "heard"
+msgstr "entendues"
+
+#: src/ui.rs
+msgid "level"
+msgstr "niveau"
+
+#: src/ui.rs
+msgid "loudest"
+msgstr "maximum"
+
+#: src/ui.rs
+#, rust-format
+msgid "Level of {bus}"
+msgstr "Niveau de {bus}"
+
+#: src/ui.rs
+#, rust-format
+msgid "Make {bus} wait"
+msgstr "Mettre {bus} en pause"
+
+#: src/ui.rs
+#, rust-format
+msgid "{bus} waits"
+msgstr "{bus} est en pause"
+
+#: src/ui.rs
+#, rust-format
+msgid "Mute {bus}"
+msgstr "Couper {bus}"
+
+#: src/ui.rs
+#, rust-format
+msgid "{bus} is muted"
+msgstr "{bus} est coupé"
+
+#: src/ui.rs
+#, rust-format
+msgid "Hear only {bus}"
+msgstr "Écouter seulement {bus}"
+
+#: src/ui.rs
+#, rust-format
+msgid "{bus} is heard alone"
+msgstr "{bus} est écouté seul"
+
+#: src/ui.rs
+#, rust-format
+msgid "Change {bus}"
+msgstr "Modifier {bus}"
+
+#: src/ui.rs
+#, rust-format
+msgid "Change this effect of {bus}"
+msgstr "Modifier cet effet de {bus}"
+
+#: src/ui.rs
+msgid "The part of the time that this effect uses"
+msgstr "La part du temps que prend cet effet"
+
+#: src/ui.rs
+#, rust-format
+msgid "source {number}: {seen}"
+msgstr "source {number} : {seen}"
+
+#: src/ui.rs
+msgid "This bank has no events."
+msgstr "Cette banque n’a pas d’événements."
+
+#: src/ui.rs
+#, rust-format
+msgid "Play {event}"
+msgstr "Jouer {event}"
+
+#: src/ui.rs
+#, rust-format
+msgid "Stop {event}"
+msgstr "Arrêter {event}"
+
+#: src/ui.rs
+#, rust-format
+msgid ""
+"Play {event} from the place of a source, and not without a place. When there "
+"are several sources, each press goes to the next source, and after the last "
+"source to no place."
+msgstr ""
+"Jouer {event} depuis la place d’une source, et non sans place. Quand il y a "
+"plusieurs sources, chaque clic passe à la source suivante, et après la "
+"dernière source, à aucune place."
+
+#: src/ui.rs
+#, rust-format
+msgid "Change {event}"
+msgstr "Modifier {event}"
+
+#: src/ui.rs
+msgid "This bank has no parameters."
+msgstr "Cette banque n’a pas de paramètres."
+
+#: src/ui.rs
+#, rust-format
+msgid "Set back to {value}, the value at the start"
+msgstr "Remettre à {value}, la valeur au départ"
+
+#: src/ui.rs
+#, rust-format
+msgid "Change {parameter}"
+msgstr "Modifier {parameter}"
+
+#: src/ui.rs
+msgid "controls nothing"
+msgstr "ne commande rien"
+
+#. Translators: this is what comes between two things in "controls the gain of music, the pitch of rain".
+#: src/ui.rs
+msgid ", the "
+msgstr ", "
+
+#: src/ui.rs
+msgid "This bank has no sounds."
+msgstr "Cette banque n’a pas de sons."
+
+#: src/ui.rs
+#, rust-format
+msgid "Play {sound} alone: one time, without a place and without an event"
+msgstr "Jouer {sound} seul : une fois, sans place et sans événement"
+
+#: src/ui.rs
+#, rust-format
+msgid "Stop the sound {sound}"
+msgstr "Arrêter le son {sound}"
+
+#: src/ui.rs
+#, rust-format
+msgid "Change {sound}"
+msgstr "Modifier {sound}"
+
+#: src/ui.rs
+#, rust-format
+msgid ""
+"The recording stopped by itself: it is {minutes} minutes long, and this is "
+"the longest."
+msgstr ""
+"L’enregistrement s’est arrêté tout seul : il dure {minutes} minutes, et "
+"c’est la durée la plus longue."
+
+#: src/ui.rs
+msgid "paused"
+msgstr "en pause"
+
+#: src/ui.rs
+msgid "waits"
+msgstr "attend"
+
+#: src/ui.rs
+msgid "muted"
+msgstr "coupé"
+
+#: src/ui.rs
+#, rust-format
+msgid "uses {load:.2} %"
+msgstr "prend {load:.2} %"
+
+#: src/ui.rs
+#, rust-format
+msgid "{n} playing"
+msgid_plural "{n} playing"
+msgstr[0] "{n} en lecture"
+msgstr[1] "{n} en lecture"
+
+#: src/ui.rs
+#, rust-format
+msgid "playing {times} times"
+msgstr "en lecture {times} fois"
+
+#: src/ui.rs
+msgid "the game at an earlier moment"
+msgstr "le jeu à un moment passé"
+
+#: src/ui.rs
+msgid "the game"
+msgstr "le jeu"
+
+#: src/ui.rs
+msgid "no game"
+msgstr "pas de jeu"
+
+#: src/ui.rs
+msgid "no output device: you hear nothing"
+msgstr "pas de périphérique de sortie : vous n’entendez rien"
+
+#: src/ui.rs
+#, rust-format
+msgid "load {mean:.1} %, highest {highest:.1} %"
+msgstr "charge {mean:.1} %, max. {highest:.1} %"
+
+#: src/ui.rs
+msgid "No history of the game is kept yet."
+msgstr "Aucun historique du jeu n’est encore gardé."
+
+#: src/ui.rs
+#, rust-format
+msgid "from {fewest} to {most} voices"
+msgstr "de {fewest} à {most} voix"
+
+#: src/ui.rs
+#, rust-format
+msgid ""
+"during {long}: mixing used {mean:.1} % of the time, highest {highest:.1} % · "
+"{voices}"
+msgstr ""
+"pendant {long} : le mixage a pris {mean:.1} % du temps, au plus "
+"{highest:.1} % · {voices}"
+
+#: src/ui.rs
+msgid "No event is playing."
+msgstr "Aucun événement n’est en lecture."
+
+#: src/ui.rs
+msgid "off"
+msgstr "désactivé"
+
+#: src/ui.rs
+#, rust-format
+msgid "{load:.1} % of the time, highest {highest:.1} %"
+msgstr "{load:.1} % du temps, au plus {highest:.1} %"
+
+#. Translators: this is a number of voices that read their sound little by little from its file.
+#: src/ui.rs
+#, rust-format
+msgid "{n} streamed"
+msgid_plural "{n} streamed"
+msgstr[0] "{n} en flux"
+msgstr[1] "{n} en flux"
+
+#: src/ui.rs
+#, rust-format
+msgid "{rate} Hz, buffers of {frames} frames"
+msgstr "{rate} Hz, tampons de {frames} trames"
+
+#: src/ui.rs
+msgid "has not played yet"
+msgstr "n’a pas encore joué"
+
+#: src/ui.rs
+msgid ""
+"Open the description of the bank that the game plays. The studio then shows "
+"here what the game has at another value, and it writes this value into the "
+"description when you ask."
+msgstr ""
+"Ouvrez la description de la banque que joue le jeu. Le studio montre alors "
+"ici ce qui a une autre valeur dans le jeu, et il écrit cette valeur dans la "
+"description quand vous le demandez."
+
+#: src/ui.rs
+#, rust-format
+msgid ""
+"The buses of the game that {name} also names have the gains and the effects "
+"that {name} says."
+msgstr ""
+"Les bus du jeu que {name} nomme aussi ont les gains et les effets que dit "
+"{name}."
+
+#: src/ui.rs
+msgid "Keep"
+msgstr "Garder"
+
+#: src/ui.rs
+#, rust-format
+msgid "Write this value of the game into {name}"
+msgstr "Écrire cette valeur du jeu dans {name}"
+
+#: src/ui.rs
+msgid "Keep all"
+msgstr "Tout garder"
+
+#: src/ui.rs
+#, rust-format
+msgid "Write all these values of the game into {name}"
+msgstr "Écrire toutes ces valeurs du jeu dans {name}"
+
+#: src/ui.rs
+#, rust-format
+msgid "The value of the game is written in {name}."
+msgid_plural "{n} values of the game are written in {name}."
+msgstr[0] "La valeur du jeu est écrite dans {name}."
+msgstr[1] "{n} valeurs du jeu sont écrites dans {name}."
+
+#: src/ui.rs
+msgid ""
+"Save the description to keep this in its file (Ctrl+S). To undo this, stop "
+"watching the game first."
+msgstr ""
+"Enregistrez la description pour garder cela dans son fichier (Ctrl+S). Pour "
+"l’annuler, arrêtez d’abord d’observer le jeu."
+
+#: src/ui.rs
+msgid "The game has no parameters."
+msgstr "Le jeu n’a pas de paramètres."
+
+#: src/ui.rs
+msgid ""
+"The value of the parameter. A change here changes the value in the running "
+"game, until the game sets the value itself."
+msgstr ""
+"La valeur du paramètre. Une modification ici change la valeur dans le jeu en "
+"marche, jusqu’à ce que le jeu fixe lui-même la valeur."
+
+#: src/ui.rs
+#, rust-format
+msgid "The value of {name} in the game"
+msgstr "La valeur de {name} dans le jeu"
+
+#: src/ui.rs
+msgid ""
+"The gain of the bus. A change here changes the gain in the running game."
+msgstr ""
+"Le gain du bus. Une modification ici change le gain dans le jeu en marche."
+
+#: src/ui.rs
+#, rust-format
+msgid "Gain of {bus} in the game"
+msgstr "Gain de {bus} dans le jeu"
+
+#: src/ui.rs
+#, rust-format
+msgid "Make {bus} wait in the running game"
+msgstr "Mettre {bus} en pause dans le jeu en marche"
+
+#: src/ui.rs
+#, rust-format
+msgid "{bus} waits in the game"
+msgstr "{bus} est en pause dans le jeu"
+
+#: src/ui.rs
+#, rust-format
+msgid "Mute {bus} in the running game"
+msgstr "Couper {bus} dans le jeu en marche"
+
+#: src/ui.rs
+#, rust-format
+msgid "{bus} is muted in the game"
+msgstr "{bus} est coupé dans le jeu"
+
+#: src/ui.rs
+#, rust-format
+msgid "Hear only {bus} in the running game"
+msgstr "Écouter seulement {bus} dans le jeu en marche"
+
+#: src/ui.rs
+#, rust-format
+msgid "{bus} is heard alone in the game"
+msgstr "{bus} est écouté seul dans le jeu"
+
+#: src/ui.rs
+msgid ""
+"Tells whether the effect is on. A change here turns the effect on or off in "
+"the running game."
+msgstr ""
+"Dit si l’effet est activé. Une modification ici active ou désactive l’effet "
+"dans le jeu en marche."
+
+#: src/ui.rs
+#, rust-format
+msgid "The {effect} of {bus} is on in the game"
+msgstr "{effect} de {bus} : activé dans le jeu"
+
+#: src/ui.rs
+msgid ""
+"The value of the setting. A change here changes the setting in the running "
+"game."
+msgstr ""
+"La valeur du réglage. Une modification ici change le réglage dans le jeu en "
+"marche."
+
+#: src/ui.rs
+#, rust-format
+msgid "The {named} of the {effect} of {bus} in the game"
+msgstr "{named}, {effect} de {bus}, dans le jeu"
+
+#: src/ui.rs
+msgid "the window has nothing to draw"
+msgstr "la fenêtre n’a rien à dessiner"
+
+#: src/ui.rs
+msgid "the window is not shown"
+msgstr "la fenêtre n’est pas affichée"
+
+#: src/ui.rs
+#, rust-format
+msgid "{name} plays from the place of source {number}"
+msgstr "{name} joue depuis la place de la source {number}"
+
+#: src/ui.rs
+#, rust-format
+msgid "{name} plays from the place of the source"
+msgstr "{name} joue depuis la place de la source"
+
+#: src/ui.rs
+#, rust-format
+msgid "{name} plays from no place"
+msgstr "{name} joue sans place"
+
+#: src/watch.rs
+#, rust-format
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+#: src/watch.rs
+#, rust-format
+msgid ""
+"{given} is not the address of a game: give a machine and a port, for example "
+"{example}"
+msgstr ""
+"{given} n’est pas l’adresse d’un jeu : donnez une machine et un port, par "
+"exemple {example}"
+
+#: src/watch.rs
+msgid "filter"
+msgstr "filtre"
+
+#: src/watch.rs
+msgid "delay"
+msgstr "écho"
+
+#: src/watch.rs
+msgid "reverb"
+msgstr "réverbération"
+
+#: src/watch.rs
+msgid "compressor"
+msgstr "compresseur"
+
+#: src/watch.rs
+msgid "limiter"
+msgstr "limiteur"
+
+#: src/watch.rs
+msgid "custom"
+msgstr "effet du programme"
+
+#: src/watch.rs
+#, rust-format
+msgid "bus {at}"
+msgstr "bus {at}"
+
+#: src/watch.rs
+#, rust-format
+msgid "event {number}"
+msgstr "événement {number}"
+
+#: src/watch.rs
+#, rust-format
+msgid "parameter {number}"
+msgstr "paramètre {number}"
+
+#: src/watch.rs
+#, rust-format
+msgid "cannot start the thread that watches the game: {error}"
+msgstr "impossible de démarrer le fil d’exécution qui observe le jeu : {error}"
+
+#: src/watch.rs
+msgid "this is not a history of a game: the file ends before its first line"
+msgstr ""
+"ce n’est pas un historique de jeu : le fichier finit avant sa première ligne"
+
+#: src/watch.rs
+msgid "the file holds no history of a game"
+msgstr "le fichier ne contient aucun historique de jeu"
+
+#: src/watch.rs
+#, rust-format
+msgid "Looking for a game at {address}…"
+msgstr "Recherche d’un jeu à {address}…"
+
+#: src/watch.rs
+#, rust-format
+msgid "No game answers at {address}: {why}. The studio tries again…"
+msgstr "Aucun jeu ne répond à {address} : {why}. Le studio essaie de nouveau…"
+
+#: src/watch.rs
+#, rust-format
+msgid ""
+"The game at {address} has sent nothing for {seconds:.0} s. The game is maybe "
+"blocked."
+msgstr ""
+"Le jeu à {address} n’a rien envoyé depuis {seconds:.0} s. Le jeu est peut-"
+"être bloqué."
+
+#: src/watch.rs
+#, rust-format
+msgid "Watching the game at {address}. This game can be changed from here."
+msgstr "Observation du jeu à {address}. Ce jeu peut être modifié d’ici."
+
+#: src/watch.rs
+#, rust-format
+msgid "Watching the game at {address}"
+msgstr "Observation du jeu à {address}"
+
+#: src/watch.rs
+#, rust-format
+msgid "History of a game, {long} long, from the file {address}"
+msgstr "Historique d’un jeu, long de {long}, du fichier {address}"
+
+#: src/watch.rs
+#, rust-format
+msgid ""
+"History of a game, {long} long, from the file {address}: {before} before its "
+"end"
+msgstr ""
+"Historique d’un jeu, long de {long}, du fichier {address} : {before} avant "
+"sa fin"
+
+#: src/watch.rs
+#, rust-format
+msgid "The game at {address}, as it was {before} ago"
+msgstr "Le jeu à {address}, tel qu’il était il y a {before}"
+
+#: src/watch.rs
+#, rust-format
+msgid "The game at {address}, as it was {before} before its last message"
+msgstr "Le jeu à {address}, tel qu’il était {before} avant son dernier message"

@@ -1,0 +1,22 @@
+[package]
+name = "arioso-studio"
+version = "0.0.1"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "A graphical tool for arioso: open the description of a sound bank, play its events, move its parameters, and watch what the engine makes of it."
+readme = "README.md"
+homepage = "https://arioso-audio.org"
+keywords = ["audio", "gamedev", "mixer", "gtk", "middleware"]
+categories = ["multimedia::audio", "game-development"]
+# The studio is not published on crates.io: it is given on its site and on GitHub.
+publish = false
+
+[dependencies]
+# The audio engine itself, as it is published.
+arioso = "0.0.5"
+gtk = { package = "gtk4", version = "0.11", features = ["v4_14"] }
+
+# The engine decodes the sounds, and this is very slow when the compiler does not optimise it.
+# So the engine is optimised also in a development build, and the studio itself is not, so that it still compiles fast.
+[profile.dev.package.arioso]
+opt-level = 3

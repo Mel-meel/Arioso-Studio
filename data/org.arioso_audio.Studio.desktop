@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Arioso Studio
+GenericName=Sound Bank Editor
+GenericName[fr]=Éditeur de banques de sons
+Comment=Play, tune and change the sound banks of a game that uses arioso
+Comment[fr]=Jouer, régler et modifier les banques de sons d’un jeu qui utilise arioso
+Exec=arioso-studio %f
+Icon=org.arioso_audio.Studio
+Terminal=false
+StartupNotify=true
+Categories=AudioVideo;Audio;GTK;
+Keywords=audio;sound;game;bank;mixer;middleware;arioso;
+Keywords[fr]=audio;son;jeu;banque;mixage;middleware;arioso;

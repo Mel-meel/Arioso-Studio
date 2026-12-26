@@ -1,0 +1,3 @@
+# The files that cargo builds.
+/target
+/*.a

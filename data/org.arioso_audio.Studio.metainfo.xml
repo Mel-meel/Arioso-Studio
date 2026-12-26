@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.arioso_audio.Studio</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>Arioso Studio</name>
+  <summary>Play, tune and change the sound banks of a game</summary>
+  <summary xml:lang="fr">Jouer, régler et modifier les banques de sons d’un jeu</summary>
+  <description>
+    <p>
+      Arioso Studio is the graphical tool of arioso, an audio engine for games.
+      It opens the description of a sound bank, which is a text that a person can also write by hand.
+    </p>
+    <p xml:lang="fr">
+      Arioso Studio est l’outil graphique d’arioso, un moteur audio pour les jeux.
+      Il ouvre la description d’une banque de sons, un texte qu’une personne peut aussi écrire à la main.
+    </p>
+    <p>With the studio, you can:</p>
+    <p xml:lang="fr">Avec le studio, vous pouvez :</p>
+    <ul>
+      <li>play the events and the sounds of a bank, and move its parameters;</li>
+      <li xml:lang="fr">jouer les événements et les sons d’une banque, et bouger ses paramètres ;</li>
+      <li>change the buses, the effects, the events and the curves, and hear the result at once;</li>
+      <li xml:lang="fr">modifier les bus, les effets, les événements et les courbes, et entendre aussitôt le résultat ;</li>
+      <li>put sources and a listener on a plan, to hear distance, direction and movement;</li>
+      <li xml:lang="fr">placer des sources et un auditeur sur un plan, pour entendre la distance, la direction et le mouvement ;</li>
+      <li>record what you hear to a sound file;</li>
+      <li xml:lang="fr">enregistrer ce que vous entendez dans un fichier de son ;</li>
+      <li>watch a running game, change its gains and its effects, and keep what sounds right in the bank.</li>
+      <li xml:lang="fr">observer un jeu en marche, modifier ses gains et ses effets, et garder dans la banque ce qui sonne bien.</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">org.arioso_audio.Studio.desktop</launchable>
+  <url type="homepage">https://arioso-audio.org</url>
+  <developer id="org.arioso_audio">
+    <name>The Arioso project</name>
+  </developer>
+  <provides>
+    <binary>arioso-studio</binary>
+  </provides>
+  <languages>
+    <lang>en</lang>
+    <lang percentage="100">fr</lang>
+  </languages>
+  <categories>
+    <category>AudioVideo</category>
+    <category>Audio</category>
+  </categories>
+  <keywords>
+    <keyword>audio</keyword>
+    <keyword>sound</keyword>
+    <keyword>game</keyword>
+    <keyword>mixer</keyword>
+    <keyword>middleware</keyword>
+  </keywords>
+  <content_rating type="oars-1.1"/>
+</component>
